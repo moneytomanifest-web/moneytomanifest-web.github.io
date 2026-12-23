@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipBot privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Privacy policy</h1>
+    <p class="lede">ClipBot · effective December 23, 2026</p>
+  </header>
+
+  <section>
+    <h2>Who this covers</h2>
+    <p>ClipBot is a personal tool used only by its owner to upload the owner's own short clips to the owner's own YouTube channels. It has no other users. This policy explains what ClipBot does with Google and YouTube data.</p>
+  </section>
+
+  <section>
+    <h2>What ClipBot accesses</h2>
+    <ul>
+      <li><strong>One Google permission:</strong> <code>https://www.googleapis.com/auth/youtube.upload</code>, which lets ClipBot upload videos to a channel the owner connected.</li>
+      <li><strong>Sign-in tokens:</strong> when the owner connects a channel, Google gives ClipBot an access token and a refresh token so it can upload without a new sign-in each time. ClipBot never sees or stores the Google password.</li>
+      <li><strong>Upload results:</strong> the ID and link of each video ClipBot uploads, kept in a local log so the same clip is not posted twice.</li>
+    </ul>
+    <p>ClipBot does not request or read the channel's other videos, comments, subscribers, analytics, email, contacts or any other personal data.</p>
+  </section>
+
+  <section>
+    <h2>How the data is used</h2>
+    <p>The tokens are used only to upload the owner's clips (video file, title and description) to the owner's connected channel at the scheduled times. Nothing else.</p>
+  </section>
+
+  <section>
+    <h2>Where it is stored</h2>
+    <p>Tokens and upload logs are stored only on the owner's own computer, in a folder that only the owner's Windows account can open. ClipBot has no server and no database, and keeps no copy of this data anywhere else.</p>
+  </section>
+
+  <section>
+    <h2>Sharing</h2>
+    <p>ClipBot does not sell, rent, share or transfer Google or YouTube data to anyone, does not use it for advertising, and does not use it to train AI or machine-learning models. Data is sent only to Google/YouTube, to make the uploads.</p>
+    <p>ClipBot's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  </section>
+
+  <section>
+    <h2>YouTube and Google</h2>
+    <p>ClipBot uses YouTube API Services. By connecting a channel you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  </section>
+
+  <section>
+    <h2>Keeping and deleting data</h2>
+    <ul>
+      <li>Tokens are kept until the channel is disconnected. Upload logs are kept until the owner deletes them.</li>
+      <li>To disconnect at any time, remove ClipBot at <a href="https://myaccount.google.com/permissions">Google Account → Third-party connections</a>. The tokens stop working at once. Deleting ClipBot's <code>secrets\tokens</code> folder removes the stored copies.</li>
+      <li>Videos already uploaded stay on the channel until they are deleted in YouTube Studio.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Changes and contact</h2>
+    <p>If this policy changes, the new version is posted on this page with a new date. Questions: <a href="mailto:moneytomanifest@gmail.com">moneytomanifest@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
